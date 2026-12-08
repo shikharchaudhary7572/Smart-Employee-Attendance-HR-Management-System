@@ -1,0 +1,16 @@
+{
+  "name": "smart-attendance-hrms",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Smart Employee Attendance & HR Management System",
+  "scripts": {
+    "dev": "concurrently -n API,WEB -c cyan,magenta \"npm --prefix backend run dev\" \"npm --prefix frontend run dev\"",
+    "start": "concurrently -n API,WEB -c cyan,magenta \"npm --prefix backend start\" \"npm --prefix frontend run preview\"",
+    "seed": "npm --prefix backend run seed",
+    "test": "npm --prefix backend test",
+    "build": "npm --prefix frontend run build"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
